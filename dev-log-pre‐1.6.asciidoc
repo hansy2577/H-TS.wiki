@@ -1,1 +1,6 @@
-P
+# v1.5 
+
+* make a better menu style.
+* make Gui in game (maps, next station warning, speed limits pop-up) small.
+* add a little description ( help ) Tab in the Menu.
+*Fix Home Button ( Didn't show due to the path error )
