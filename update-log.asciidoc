@@ -5,4 +5,5 @@
 * add a little description ( help ) Tab in the Menu.
 * Fix Home Button ( Didn't show due to the path error )
 
-<h4>Note</h4>
+<strong>Note :</strong>
+
