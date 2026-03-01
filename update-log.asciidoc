@@ -7,6 +7,6 @@
 
 ## Note :
 
-the game performance is really bad when you connection Is Bad or slow due to the backgrounds reloading for the animation ,so in the next update i gonna try to fixe this. 
-I Have Nothing more to say about this update , Just the Next Update gonna be better.
+Recently i see game performance is really bad when you connection Is Bad or slow due to the backgrounds reloading for the animation ,so for the new update i gonna try to fixe this too.<br> 
+And yeah , I Have Nothing more to say about this little update , Just the Next Update gonna be better ( if everything it Good :} ).
  
